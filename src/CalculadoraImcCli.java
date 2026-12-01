@@ -36,7 +36,7 @@ public class CalculadoraImcCli {
                     break;
 
                 case 4:
-                    System.out.println("Funcionalidad pendiente.");
+                    ejecutarPesoMaximo();
                     break;
 
                 case 5:
@@ -117,6 +117,31 @@ public class CalculadoraImcCli {
 
         System.out.printf(
             "Peso minimo recomendado: %.2f kg%n", pesoMinimo
+        );
+    }
+
+    // Funcionalidad 4 - Andres
+    private void ejecutarPesoMaximo() {
+
+        System.out.print("Ingrese su estatura en metros: ");
+
+        if (!scanner.hasNextDouble()) {
+            System.out.println("Ingrese un valor numerico valido.");
+            scanner.next();
+            return;
+        }
+
+        double estatura = scanner.nextDouble();
+
+        if (!Double.isFinite(estatura) || estatura <= 0) {
+            System.out.println("La estatura debe ser positiva y finita.");
+            return;
+        }
+
+        double pesoMaximo = calculadora.calcularPesoMaximo(estatura);
+
+        System.out.printf(
+            "Peso maximo recomendado: %.2f kg%n", pesoMaximo
         );
     }
 

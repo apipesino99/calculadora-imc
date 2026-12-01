@@ -25,5 +25,8 @@ public class CalculadoraImc {
     }
 
     // Dev 4 - Andres: Calcular peso maximo.
+    public double calcularPesoMaximo(double estatura) {
+        return 24.9 * estatura * estatura;
+    }
 
 }
