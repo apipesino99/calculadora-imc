@@ -45,10 +45,10 @@ java -cp out Main
 ## Estado del proyecto
 
 - [x] Creacion del proyecto base.
-- [ ] Calcular IMC.
-- [ ] Clasificar IMC.
-- [ ] Calcular peso minimo recomendado.
-- [ ] Calcular peso maximo recomendado.
+- [x] Calcular IMC.
+- [x] Clasificar IMC.
+- [x] Calcular peso minimo recomendado.
+- [x] Calcular peso maximo recomendado.
 
 ## Evidencias
 
